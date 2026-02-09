@@ -1,0 +1,19 @@
+ imgProxy Skipped - Image is already present locally 
+ pgmeta Skipped - Image is already present locally 
+ vector Skipped - Image is already present locally 
+ api Skipped - Image is already present locally 
+ edgeRuntime Skipped - Image is already present locally 
+ analytics Skipped - Image is already present locally 
+ db Skipped - Image is already present locally 
+ gateway Skipped - Image is already present locally 
+ mailpit Skipped - Image is already present locally 
+ realtime Skipped - Image is already present locally 
+ storage Skipped - Image is already present locally 
+ studio Skipped - Image is already present locally 
+ auth Skipped - Image is already present locally 
+Starting database...
+Stopping containers...
+failed to start docker container: Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint supabase_db_rilcot-os (27c7084b452d2a5a2b172de67a1c8d224217a0e9bd02c9ad818062df6c8ae764): Bind for 0.0.0.0:54322 failed: port is already allocated
+
+Try stopping the running project with supabase stop --project-id Genesis
+Or configure a different db port in supabase\config.toml
